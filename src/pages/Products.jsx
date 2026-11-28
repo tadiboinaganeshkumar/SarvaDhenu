@@ -1,0 +1,323 @@
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { AnimatePresence, motion } from 'framer-motion'
+import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react'
+import ProductShowcase from '../components/ProductShowcase'
+import './Products.css'
+
+const products = [
+  {
+    name: 'Velvet Sip',
+    type: 'Cow Milkshake',
+    tagline: 'A little sweetness in every sip.',
+    image: '/products/velvet-sip.jpg',
+    duration: 6200,
+    accent: '#D9E8C7',
+    tint: 'rgba(36, 104, 64, 0.3)',
+  },
+  {
+    name: 'MalaiMelt',
+    type: 'Fresh Cow Paneer',
+    tagline: 'Softness that brings every meal to life.',
+    image: '/products/malai-melt.jpg',
+    duration: 5800,
+    accent: '#E8E3C9',
+    tint: 'rgba(167, 201, 154, 0.24)',
+  },
+  {
+    name: 'Swarna Bilona',
+    type: 'Cow Ghee',
+    tagline: 'Golden richness, inspired by tradition.',
+    image: '/products/swarna-bilona.jpg',
+    duration: 6500,
+    accent: '#F2CF8B',
+    tint: 'rgba(196, 132, 48, 0.3)',
+  },
+  {
+    name: 'Meadow Fresh',
+    type: 'Cow Curd',
+    tagline: 'Freshness made part of your everyday.',
+    image: '/products/meadow-fresh.jpg',
+    duration: 6000,
+    accent: '#CDE8D5',
+    tint: 'rgba(126, 184, 150, 0.26)',
+  },
+  {
+    name: 'EarthKind',
+    type: 'Cow Dung Compost',
+    tagline: 'Nourish the soil. Grow naturally.',
+    image: '/products/earthkind.jpg',
+    duration: 6400,
+    accent: '#D8C4A4',
+    tint: 'rgba(121, 85, 52, 0.3)',
+  },
+  {
+    name: 'Sacred Ember',
+    type: 'Cow Dung Dhoop',
+    tagline: 'Tradition in every fragrant moment.',
+    image: '/products/sacred-ember.jpg',
+    duration: 6300,
+    accent: '#F0C48F',
+    tint: 'rgba(190, 112, 42, 0.28)',
+  },
+  {
+    name: 'VedaGlow',
+    type: 'Cow Milk & Saffron Soap',
+    tagline: 'A gentle touch of nature.',
+    image: '/products/vedaglow.jpg',
+    duration: 5900,
+    accent: '#F2D8A8',
+    tint: 'rgba(226, 174, 92, 0.24)',
+  },
+  {
+    name: 'FarmRoot',
+    type: 'Cow Feed & Nutrition',
+    tagline: 'Thoughtful care for every day.',
+    image: '/products/farmroot.jpg',
+    duration: 6100,
+    accent: '#D6E6A9',
+    tint: 'rgba(94, 128, 54, 0.28)',
+  },
+]
+
+const pureMeadow = {
+  eyebrow: 'Fresh Dairy',
+  name: 'Pure Meadow',
+  productType: 'Fresh Cow Milk',
+  tagline: 'Pure freshness, naturally delivered.',
+  description:
+    'Farm-fresh cow milk, gently collected and carefully bottled to preserve its natural richness. Clean, creamy and full of everyday goodness — brought from our herd to your table with care.',
+  image: '/products/Milk.png',
+  imageAlt: 'Pure Meadow fresh cow milk',
+  tone: 'cream',
+}
+
+const slideVariants = {
+  enter: (direction) => ({
+    opacity: 0,
+    x: direction > 0 ? '4%' : '-4%',
+  }),
+  center: {
+    opacity: 1,
+    x: 0,
+    transition: { duration: 0.9, ease: [0.22, 1, 0.36, 1] },
+  },
+  exit: (direction) => ({
+    opacity: 0,
+    x: direction > 0 ? '-3%' : '3%',
+    transition: { duration: 0.75, ease: [0.4, 0, 0.2, 1] },
+  }),
+}
+
+const copyVariants = {
+  hidden: (direction) => ({
+    opacity: 0,
+    x: direction > 0 ? 46 : -46,
+  }),
+  visible: {
+    opacity: 1,
+    x: 0,
+    transition: {
+      duration: 0.75,
+      ease: [0.22, 1, 0.36, 1],
+      staggerChildren: 0.09,
+    },
+  },
+  exit: (direction) => ({
+    opacity: 0,
+    x: direction > 0 ? -30 : 30,
+    transition: { duration: 0.4, ease: 'easeIn' },
+  }),
+}
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1] },
+  },
+}
+
+const formatIndex = (index) => String(index + 1).padStart(2, '0')
+
+function Products() {
+  const [activeIndex, setActiveIndex] = useState(0)
+  const [direction, setDirection] = useState(1)
+  const [isPlaying, setIsPlaying] = useState(true)
+  const touchStartX = useRef(0)
+
+  const nextSlide = useCallback(() => {
+    setDirection(1)
+    setActiveIndex((current) => (current + 1) % products.length)
+  }, [])
+
+  const prevSlide = useCallback(() => {
+    setDirection(-1)
+    setActiveIndex((current) => (current - 1 + products.length) % products.length)
+  }, [])
+
+  const goToSlide = useCallback(
+    (index) => {
+      if (index === activeIndex) return
+      setDirection(index > activeIndex ? 1 : -1)
+      setActiveIndex(index)
+    },
+    [activeIndex],
+  )
+
+  useEffect(() => {
+    products.forEach((product) => {
+      const image = new Image()
+      image.src = product.image
+    })
+  }, [])
+
+  useEffect(() => {
+    if (!isPlaying) return undefined
+    const timer = window.setTimeout(nextSlide, products[activeIndex].duration)
+    return () => window.clearTimeout(timer)
+  }, [activeIndex, isPlaying, nextSlide])
+
+  useEffect(() => {
+    const handleKeyDown = (event) => {
+      if (event.key === 'ArrowRight') nextSlide()
+      if (event.key === 'ArrowLeft') prevSlide()
+      if (event.key === ' ') {
+        event.preventDefault()
+        setIsPlaying((playing) => !playing)
+      }
+    }
+    window.addEventListener('keydown', handleKeyDown)
+    return () => window.removeEventListener('keydown', handleKeyDown)
+  }, [nextSlide, prevSlide])
+
+  const handleTouchStart = (event) => {
+    touchStartX.current = event.touches[0].clientX
+  }
+
+  const handleTouchEnd = (event) => {
+    const distance = event.changedTouches[0].clientX - touchStartX.current
+    if (Math.abs(distance) < 60) return
+    if (distance > 0) prevSlide()
+    else nextSlide()
+  }
+
+  const activeProduct = products[activeIndex]
+
+  return (
+    <>
+      <section
+        className="showcase"
+        aria-label="Featured CowMilk products"
+        style={{ '--active-accent': activeProduct.accent }}
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+      >
+        <AnimatePresence initial={false} custom={direction}>
+          <motion.div
+            key={activeIndex}
+            className="showcase-slide"
+            custom={direction}
+            variants={slideVariants}
+            initial="enter"
+            animate="center"
+            exit="exit"
+            style={{
+              '--slide-duration': `${activeProduct.duration}ms`,
+              '--tint': activeProduct.tint,
+            }}
+          >
+            <motion.div
+              className="showcase-parallax"
+              animate={{ x: [0, -18], y: [0, 10] }}
+              transition={{ duration: activeProduct.duration / 1000, ease: 'linear' }}
+            >
+              <div
+                className="showcase-media"
+                style={{ backgroundImage: `url(${activeProduct.image})` }}
+              />
+            </motion.div>
+
+            <div className="showcase-shade" />
+            <div className="showcase-tint" />
+            <div className="showcase-vignette" />
+
+            <div className="showcase-content">
+              <motion.div
+                className="showcase-copy"
+                custom={direction}
+                variants={copyVariants}
+                initial="hidden"
+                animate="visible"
+                exit="exit"
+                aria-live="polite"
+              >
+                <motion.p className="showcase-kicker" variants={itemVariants}>
+                  Featured Collection
+                </motion.p>
+                <motion.h1 className="showcase-name" variants={itemVariants}>
+                  {activeProduct.name}
+                </motion.h1>
+                <motion.p className="showcase-type" variants={itemVariants}>
+                  {activeProduct.type}
+                </motion.p>
+                <motion.p className="showcase-tagline" variants={itemVariants}>
+                  {activeProduct.tagline}
+                </motion.p>
+              </motion.div>
+            </div>
+          </motion.div>
+        </AnimatePresence>
+
+        <div className="showcase-bottom">
+          <div className="showcase-pagination" aria-label="Product slide navigation">
+            {products.map((product, index) => (
+              <button
+                key={product.name}
+                type="button"
+                className={`showcase-dot ${index === activeIndex ? 'is-active' : ''}`}
+                onClick={() => goToSlide(index)}
+                aria-label={`Go to slide ${formatIndex(index)}: ${product.name}`}
+                aria-current={index === activeIndex ? 'true' : undefined}
+              />
+            ))}
+            <span className="showcase-counter">
+              {formatIndex(activeIndex)} <span>/</span> {formatIndex(products.length - 1)}
+            </span>
+          </div>
+
+          <div className="showcase-actions">
+            <button
+              type="button"
+              className="showcase-action-btn showcase-nav-btn"
+              onClick={prevSlide}
+              aria-label="Previous product"
+            >
+              <ChevronLeft size={19} strokeWidth={1.8} />
+            </button>
+            <button
+              type="button"
+              className="showcase-action-btn"
+              onClick={() => setIsPlaying((playing) => !playing)}
+              aria-label={isPlaying ? 'Pause slideshow' : 'Play slideshow'}
+            >
+              {isPlaying ? <Pause size={18} strokeWidth={1.8} /> : <Play size={18} strokeWidth={1.8} />}
+            </button>
+            <button
+              type="button"
+              className="showcase-action-btn showcase-nav-btn"
+              onClick={nextSlide}
+              aria-label="Next product"
+            >
+              <ChevronRight size={19} strokeWidth={1.8} />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <ProductShowcase {...pureMeadow} />
+    </>
+  )
+}
+
+export default Products
