@@ -267,3 +267,72 @@
     animation: none;
   }
 }
+
+/* Products page only: snug inter-section gaps with a little room under the CTA. */
+.product-showcase {
+  padding-top: clamp(8px, 1.2vw, 12px);
+}
+
+.product-showcase + .product-showcase {
+  padding-top: clamp(3px, 1.2vw, 7px);
+}
+
+.product-showcase:not(:last-of-type) {
+  padding-bottom: 9px;
+}
+
+/* Pure Meadow: 690 x 525 outer card, 660 x 495 image frame, 15px inset. */
+.product-showcase--cream .product-showcase__eyebrow::before {
+  flex: 0 0 65px;
+  width: 65px;
+  height: 1px;
+  background: #174D35;
+}
+
+.product-showcase--cream .product-showcase__media {
+  width: min(690px, 100%);
+  margin-inline: auto;
+  aspect-ratio: 690 / 525;
+  padding: 15px;
+  border-radius: 36px;
+}
+
+.product-showcase--cream .product-showcase__media::before {
+  inset: -10px 12px 12px -10px;
+  border-radius: 36px;
+}
+
+.product-showcase--cream .product-showcase__image-frame {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 0;
+  border-radius: 30px;
+}
+
+.product-showcase--cream .product-showcase__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 20% 50%;
+}
+
+.product-showcase--cream .product-showcase__media:hover .product-showcase__image {
+  transform: none;
+}
+
+@media (max-width: 640px) {
+  .product-showcase--cream .product-showcase__media {
+    padding: 12px;
+    border-radius: 30px;
+  }
+
+  .product-showcase--cream .product-showcase__media::before {
+    inset: -6px 8px 8px -6px;
+    border-radius: 30px;
+  }
+
+  .product-showcase--cream .product-showcase__image-frame {
+    border-radius: 26px;
+  }
+}

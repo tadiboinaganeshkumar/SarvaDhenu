@@ -91,6 +91,47 @@ const pureMeadow = {
   tone: 'cream',
 }
 
+const swarnaBilona = {
+  eyebrow: 'Heritage Dairy',
+  name: 'Swarna Bilona',
+  productType: 'Traditional Cow Ghee',
+  tagline: 'Golden richness, inspired by tradition.',
+  description:
+    'Churned slowly from fresh cow cream using the time-honoured bilona method, this golden ghee brings a rich, nutty warmth and a clean, lingering finish to everyday cooking.',
+  image: '/products/Ghee.png',
+  imageAlt: 'Swarna Bilona traditional cow ghee',
+  tone: 'cream',
+  reverse: true,
+  ctaLabel: 'Explore Ghee',
+}
+
+const malaiMelt = {
+  eyebrow: 'Fresh Dairy',
+  name: 'MalaiMelt',
+  productType: 'Fresh Cow Paneer',
+  tagline: 'Softness that brings every meal to life.',
+  description:
+    'Freshly set from rich cow milk, this soft and delicate paneer melts gently into every dish, bringing a clean, creamy texture and everyday goodness to your table.',
+  image: '/products/Paneer.png',
+  imageAlt: 'MalaiMelt fresh cow paneer',
+  tone: 'cream',
+  ctaLabel: 'Explore Paneer',
+}
+
+const velvetSip = {
+  eyebrow: 'Chilled Delight',
+  name: 'Velvet Sip',
+  productType: 'Cow Milkshake',
+  tagline: 'A little sweetness in every sip.',
+  description:
+    'A creamy cow-milk shake blended with a touch of natural sweetness, chilled to silky perfection for a little joy in every sip.',
+  image: '/products/MilkShake.png',
+  imageAlt: 'Velvet Sip cow milkshake',
+  tone: 'cream',
+  reverse: true,
+  ctaLabel: 'Explore Milkshake',
+}
+
 const slideVariants = {
   enter: (direction) => ({
     opacity: 0,
@@ -316,6 +357,9 @@ function Products() {
       </section>
 
       <ProductShowcase {...pureMeadow} />
+      <ProductShowcase {...swarnaBilona} />
+      <ProductShowcase {...malaiMelt} />
+      <ProductShowcase {...velvetSip} />
     </>
   )
 }
