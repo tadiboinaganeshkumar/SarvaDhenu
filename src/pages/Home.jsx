@@ -92,6 +92,8 @@ const brandRow1 = [
   { name: 'PureMoo', className: 'brand-style-2' },
   { name: 'NatureCow', className: 'brand-style-3' },
   { name: 'DesiRoots', className: 'brand-style-4' },
+  { name: 'DairyDew', className: 'brand-style-9' },
+  { name: 'GoldenGraze', className: 'brand-style-10' },
 ]
 
 const brandRow2 = [
@@ -99,6 +101,8 @@ const brandRow2 = [
   { name: 'OrganicRoots', className: 'brand-style-6' },
   { name: 'FreshFields', className: 'brand-style-7' },
   { name: 'MooHarvest', className: 'brand-style-8' },
+  { name: 'MooVeda', className: 'brand-style-11' },
+  { name: 'EarthBloom', className: 'brand-style-12' },
 ]
 
 function Home() {

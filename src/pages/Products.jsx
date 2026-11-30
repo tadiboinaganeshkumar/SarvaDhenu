@@ -89,6 +89,7 @@ const pureMeadow = {
   image: '/products/Milk.png',
   imageAlt: 'Pure Meadow fresh cow milk',
   tone: 'cream',
+  ctaLabel: 'Explore Milk',
 }
 
 const swarnaBilona = {
@@ -130,6 +131,87 @@ const velvetSip = {
   tone: 'cream',
   reverse: true,
   ctaLabel: 'Explore Milkshake',
+}
+
+const meadowFreshCurd = {
+  eyebrow: 'Fresh Dairy',
+  name: 'Meadow Fresh',
+  productType: 'Fresh Cow Curd',
+  tagline: 'Freshness made part of your everyday.',
+  description:
+    'Naturally set from fresh cow milk with a gentle culture, this soft and creamy curd brings a clean, tangy freshness to every meal. Wholesome and simple, it is everyday goodness at its most comforting.',
+  image: '/products/Curd.png',
+  imageAlt: 'Meadow Fresh fresh cow curd',
+  tone: 'cream',
+  ctaLabel: 'Explore Curd',
+}
+
+const velvetButter = {
+  eyebrow: 'Heritage Dairy',
+  name: 'Velvet Butter',
+  productType: 'Traditional Cow Butter',
+  tagline: 'A creamy touch of goodness in every bite.',
+  description:
+    'Churned slowly from fresh cow cream the traditional way, this butter is soft, rich and naturally fragrant. A simple golden spread that brings a creamy touch of goodness to every bite.',
+  image: '/products/Butter.png',
+  imageAlt: 'Velvet Butter traditional cow butter',
+  tone: 'cream',
+  reverse: true,
+  ctaLabel: 'Explore Butter',
+}
+
+const earthKindCompost = {
+  eyebrow: 'Earth Friendly',
+  name: 'EarthKind',
+  productType: 'Organic Cow Dung Compost',
+  tagline: 'Nourish the soil. Grow naturally.',
+  description:
+    'Made from well-rotted cow dung, this organic compost enriches the soil gently and naturally. It improves texture, feeds the roots and helps your garden grow with quiet, earthy goodness.',
+  image: '/products/Dung.png',
+  imageAlt: 'EarthKind organic cow dung compost',
+  tone: 'cream',
+  ctaLabel: 'Explore Compost',
+}
+
+const sacredEmber = {
+  eyebrow: 'Heritage Ritual',
+  name: 'Sacred Ember',
+  productType: 'Cow Dung Dhoop Sticks',
+  tagline: 'Tradition in every fragrant moment.',
+  description:
+    'Rolled from cow dung and natural fragrance, these dhoop sticks fill the air with a warm, earthy aroma. A simple ritual that brings a sense of tradition and calm to every moment.',
+  image: '/products/DhoopStick.png',
+  imageAlt: 'Sacred Ember cow dung dhoop sticks',
+  tone: 'cream',
+  reverse: true,
+  ctaLabel: 'Explore Dhoop Sticks',
+}
+
+const vedaGrow = {
+  eyebrow: 'Natural Growth',
+  name: 'VedaGrow',
+  productType: 'Panchagavya Plant Tonic',
+  tagline: 'Rooted in tradition, made for growing.',
+  description:
+    'A traditional panchagavya blend made from five sacred cow ingredients, gently fermented to nourish plants from root to leaf. A time-honoured tonic that supports natural growth and keeps your garden thriving.',
+  image: '/products/vedaglow.jpg',
+  imageAlt: 'VedaGrow panchagavya plant tonic',
+  tone: 'cream',
+  ctaLabel: 'Explore Tonic',
+}
+
+const farmRoot = {
+  eyebrow: 'Daily Care',
+  name: 'FarmRoot',
+  productType: 'Cow Feed & Nutrition',
+  tagline: 'Thoughtful care for every living day.',
+  description:
+    'A thoughtful feed blend made for the everyday wellbeing of your herd. Wholesome grains and natural nutrition come together to keep your cows strong, content and cared for, day after day.',
+  image: '/products/Feed.png',
+  imageAlt: 'FarmRoot cow feed and nutrition',
+  tone: 'cream',
+  reverse: true,
+  ctaLabel: 'Explore Feed',
 }
 
 const slideVariants = {
@@ -322,9 +404,6 @@ function Products() {
                 aria-current={index === activeIndex ? 'true' : undefined}
               />
             ))}
-            <span className="showcase-counter">
-              {formatIndex(activeIndex)} <span>/</span> {formatIndex(products.length - 1)}
-            </span>
           </div>
 
           <div className="showcase-actions">
@@ -360,6 +439,12 @@ function Products() {
       <ProductShowcase {...swarnaBilona} />
       <ProductShowcase {...malaiMelt} />
       <ProductShowcase {...velvetSip} />
+      <ProductShowcase {...meadowFreshCurd} />
+      <ProductShowcase {...velvetButter} />
+      <ProductShowcase {...earthKindCompost} />
+      <ProductShowcase {...sacredEmber} />
+      <ProductShowcase {...vedaGrow} />
+      <ProductShowcase {...farmRoot} />
     </>
   )
 }
