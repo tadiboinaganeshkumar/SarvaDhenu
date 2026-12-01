@@ -90,6 +90,7 @@ const pureMeadow = {
   imageAlt: 'Pure Meadow fresh cow milk',
   tone: 'cream',
   ctaLabel: 'Explore Milk',
+  ctaTo: '/order?category=milk',
 }
 
 const swarnaBilona = {
@@ -104,6 +105,7 @@ const swarnaBilona = {
   tone: 'cream',
   reverse: true,
   ctaLabel: 'Explore Ghee',
+  ctaTo: '/order?category=ghee',
 }
 
 const malaiMelt = {
@@ -117,6 +119,7 @@ const malaiMelt = {
   imageAlt: 'MalaiMelt fresh cow paneer',
   tone: 'cream',
   ctaLabel: 'Explore Paneer',
+  ctaTo: '/order?category=paneer',
 }
 
 const velvetSip = {
@@ -131,6 +134,7 @@ const velvetSip = {
   tone: 'cream',
   reverse: true,
   ctaLabel: 'Explore Milkshake',
+  ctaTo: '/order?category=milkshake',
 }
 
 const meadowFreshCurd = {
@@ -144,6 +148,7 @@ const meadowFreshCurd = {
   imageAlt: 'Meadow Fresh fresh cow curd',
   tone: 'cream',
   ctaLabel: 'Explore Curd',
+  ctaTo: '/order?category=curd',
 }
 
 const velvetButter = {
@@ -158,6 +163,7 @@ const velvetButter = {
   tone: 'cream',
   reverse: true,
   ctaLabel: 'Explore Butter',
+  ctaTo: '/order?category=butter',
 }
 
 const earthKindCompost = {
@@ -171,6 +177,7 @@ const earthKindCompost = {
   imageAlt: 'EarthKind organic cow dung compost',
   tone: 'cream',
   ctaLabel: 'Explore Compost',
+  ctaTo: '/order?category=compost',
 }
 
 const sacredEmber = {
@@ -185,6 +192,7 @@ const sacredEmber = {
   tone: 'cream',
   reverse: true,
   ctaLabel: 'Explore Dhoop Sticks',
+  ctaTo: '/order?category=dhoop',
 }
 
 const vedaGrow = {
@@ -198,6 +206,7 @@ const vedaGrow = {
   imageAlt: 'VedaGrow panchagavya plant tonic',
   tone: 'cream',
   ctaLabel: 'Explore Tonic',
+  ctaTo: '/order?category=plant-tonic',
 }
 
 const farmRoot = {
@@ -212,6 +221,7 @@ const farmRoot = {
   tone: 'cream',
   reverse: true,
   ctaLabel: 'Explore Feed',
+  ctaTo: '/order?category=cattle-feed',
 }
 
 const slideVariants = {

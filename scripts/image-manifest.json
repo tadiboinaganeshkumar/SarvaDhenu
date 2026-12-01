@@ -1,0 +1,702 @@
+[
+  {
+    "id": "milk-001",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_2e3hk92e3hk92e3h.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_2e3hk92e3hk92e3h.png",
+    "thumbnail": "/products/thumbs/milk/milk-01.jpg"
+  },
+  {
+    "id": "milk-002",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_3j0o6c3j0o6c3j0o.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_3j0o6c3j0o6c3j0o.png",
+    "thumbnail": "/products/thumbs/milk/milk-02.jpg"
+  },
+  {
+    "id": "milk-003",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_6m3ubx6m3ubx6m3u.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_6m3ubx6m3ubx6m3u.png",
+    "thumbnail": "/products/thumbs/milk/milk-03.jpg"
+  },
+  {
+    "id": "milk-004",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_7so9ym7so9ym7so9.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_7so9ym7so9ym7so9.png",
+    "thumbnail": "/products/thumbs/milk/milk-04.jpg"
+  },
+  {
+    "id": "milk-005",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_azjb8qazjb8qazjb.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_azjb8qazjb8qazjb.png",
+    "thumbnail": "/products/thumbs/milk/milk-05.jpg"
+  },
+  {
+    "id": "milk-006",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_g6tbp6g6tbp6g6tb.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_g6tbp6g6tbp6g6tb.png",
+    "thumbnail": "/products/thumbs/milk/milk-06.jpg"
+  },
+  {
+    "id": "milk-007",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_h589qxh589qxh589.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_h589qxh589qxh589.png",
+    "thumbnail": "/products/thumbs/milk/milk-07.jpg"
+  },
+  {
+    "id": "milk-008",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_hrabr3hrabr3hrab.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_hrabr3hrabr3hrab.png",
+    "thumbnail": "/products/thumbs/milk/milk-08.jpg"
+  },
+  {
+    "id": "milk-009",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_k93jgyk93jgyk93j.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_k93jgyk93jgyk93j.png",
+    "thumbnail": "/products/thumbs/milk/milk-09.jpg"
+  },
+  {
+    "id": "milk-010",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_v6jukov6jukov6ju.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_v6jukov6jukov6ju.png",
+    "thumbnail": "/products/thumbs/milk/milk-10.jpg"
+  },
+  {
+    "id": "milk-011",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_vegmxhvegmxhvegm.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_vegmxhvegmxhvegm.png",
+    "thumbnail": "/products/thumbs/milk/milk-11.jpg"
+  },
+  {
+    "id": "milk-012",
+    "category": "milk",
+    "source": "/products/Milk/Gemini_Generated_Image_xliwloxliwloxliw.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Milk\\Gemini_Generated_Image_xliwloxliwloxliw.png",
+    "thumbnail": "/products/thumbs/milk/milk-12.jpg"
+  },
+  {
+    "id": "ghee-001",
+    "category": "ghee",
+    "source": "/products/Ghee/Gemini_Generated_Image_1goxyn1goxyn1gox.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Ghee\\Gemini_Generated_Image_1goxyn1goxyn1gox.png",
+    "thumbnail": "/products/thumbs/ghee/ghee-01.jpg"
+  },
+  {
+    "id": "ghee-002",
+    "category": "ghee",
+    "source": "/products/Ghee/Gemini_Generated_Image_3h4x9h3h4x9h3h4x.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Ghee\\Gemini_Generated_Image_3h4x9h3h4x9h3h4x.png",
+    "thumbnail": "/products/thumbs/ghee/ghee-02.jpg"
+  },
+  {
+    "id": "ghee-003",
+    "category": "ghee",
+    "source": "/products/Ghee/Gemini_Generated_Image_d2opced2opced2op.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Ghee\\Gemini_Generated_Image_d2opced2opced2op.png",
+    "thumbnail": "/products/thumbs/ghee/ghee-03.jpg"
+  },
+  {
+    "id": "ghee-004",
+    "category": "ghee",
+    "source": "/products/Ghee/Gemini_Generated_Image_tha3bstha3bstha3.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Ghee\\Gemini_Generated_Image_tha3bstha3bstha3.png",
+    "thumbnail": "/products/thumbs/ghee/ghee-04.jpg"
+  },
+  {
+    "id": "ghee-005",
+    "category": "ghee",
+    "source": "/products/Ghee/Screenshot%202026-11-30%20130434.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Ghee\\Screenshot 2026-11-30 130434.png",
+    "thumbnail": "/products/thumbs/ghee/ghee-05.jpg"
+  },
+  {
+    "id": "ghee-006",
+    "category": "ghee",
+    "source": "/products/Ghee/Screenshot%202026-11-30%20130455.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Ghee\\Screenshot 2026-11-30 130455.png",
+    "thumbnail": "/products/thumbs/ghee/ghee-06.jpg"
+  },
+  {
+    "id": "ghee-007",
+    "category": "ghee",
+    "source": "/products/Ghee/Screenshot%202026-11-30%20130509.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Ghee\\Screenshot 2026-11-30 130509.png",
+    "thumbnail": "/products/thumbs/ghee/ghee-07.jpg"
+  },
+  {
+    "id": "ghee-008",
+    "category": "ghee",
+    "source": "/products/Ghee/Screenshot%202026-11-30%20130518.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Ghee\\Screenshot 2026-11-30 130518.png",
+    "thumbnail": "/products/thumbs/ghee/ghee-08.jpg"
+  },
+  {
+    "id": "ghee-009",
+    "category": "ghee",
+    "source": "/products/Ghee/Screenshot%202026-11-30%20130536.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Ghee\\Screenshot 2026-11-30 130536.png",
+    "thumbnail": "/products/thumbs/ghee/ghee-09.jpg"
+  },
+  {
+    "id": "ghee-010",
+    "category": "ghee",
+    "source": "/products/Ghee/Screenshot%202026-11-30%20130546.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Ghee\\Screenshot 2026-11-30 130546.png",
+    "thumbnail": "/products/thumbs/ghee/ghee-10.jpg"
+  },
+  {
+    "id": "paneer-001",
+    "category": "paneer",
+    "source": "/products/Paneer/Gemini_Generated_Image_e1o3fje1o3fje1o3.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Paneer\\Gemini_Generated_Image_e1o3fje1o3fje1o3.png",
+    "thumbnail": "/products/thumbs/paneer/paneer-01.jpg"
+  },
+  {
+    "id": "paneer-002",
+    "category": "paneer",
+    "source": "/products/Paneer/Gemini_Generated_Image_la77b0la77b0la77.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Paneer\\Gemini_Generated_Image_la77b0la77b0la77.png",
+    "thumbnail": "/products/thumbs/paneer/paneer-02.jpg"
+  },
+  {
+    "id": "paneer-003",
+    "category": "paneer",
+    "source": "/products/Paneer/Gemini_Generated_Image_yhhqo8yhhqo8yhhq.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Paneer\\Gemini_Generated_Image_yhhqo8yhhqo8yhhq.png",
+    "thumbnail": "/products/thumbs/paneer/paneer-03.jpg"
+  },
+  {
+    "id": "paneer-004",
+    "category": "paneer",
+    "source": "/products/Paneer/Screenshot%202026-11-30%20131102.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Paneer\\Screenshot 2026-11-30 131102.png",
+    "thumbnail": "/products/thumbs/paneer/paneer-04.jpg"
+  },
+  {
+    "id": "paneer-005",
+    "category": "paneer",
+    "source": "/products/Paneer/Screenshot%202026-11-30%20131112.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Paneer\\Screenshot 2026-11-30 131112.png",
+    "thumbnail": "/products/thumbs/paneer/paneer-05.jpg"
+  },
+  {
+    "id": "paneer-006",
+    "category": "paneer",
+    "source": "/products/Paneer/Screenshot%202026-11-30%20131124.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Paneer\\Screenshot 2026-11-30 131124.png",
+    "thumbnail": "/products/thumbs/paneer/paneer-06.jpg"
+  },
+  {
+    "id": "paneer-007",
+    "category": "paneer",
+    "source": "/products/Paneer/Screenshot%202026-11-30%20131139.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Paneer\\Screenshot 2026-11-30 131139.png",
+    "thumbnail": "/products/thumbs/paneer/paneer-07.jpg"
+  },
+  {
+    "id": "paneer-008",
+    "category": "paneer",
+    "source": "/products/Paneer/Screenshot%202026-11-30%20131155.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Paneer\\Screenshot 2026-11-30 131155.png",
+    "thumbnail": "/products/thumbs/paneer/paneer-08.jpg"
+  },
+  {
+    "id": "paneer-009",
+    "category": "paneer",
+    "source": "/products/Paneer/Screenshot%202026-11-30%20131206.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Paneer\\Screenshot 2026-11-30 131206.png",
+    "thumbnail": "/products/thumbs/paneer/paneer-09.jpg"
+  },
+  {
+    "id": "milkshake-001",
+    "category": "milkshake",
+    "source": "/products/MilkShake/Screenshot%202026-11-30%20145123.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\MilkShake\\Screenshot 2026-11-30 145123.png",
+    "thumbnail": "/products/thumbs/milkshake/milkshake-01.jpg"
+  },
+  {
+    "id": "milkshake-002",
+    "category": "milkshake",
+    "source": "/products/MilkShake/Screenshot%202026-11-30%20145135.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\MilkShake\\Screenshot 2026-11-30 145135.png",
+    "thumbnail": "/products/thumbs/milkshake/milkshake-02.jpg"
+  },
+  {
+    "id": "milkshake-003",
+    "category": "milkshake",
+    "source": "/products/MilkShake/Screenshot%202026-11-30%20145153.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\MilkShake\\Screenshot 2026-11-30 145153.png",
+    "thumbnail": "/products/thumbs/milkshake/milkshake-03.jpg"
+  },
+  {
+    "id": "milkshake-004",
+    "category": "milkshake",
+    "source": "/products/MilkShake/Screenshot%202026-11-30%20145323.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\MilkShake\\Screenshot 2026-11-30 145323.png",
+    "thumbnail": "/products/thumbs/milkshake/milkshake-04.jpg"
+  },
+  {
+    "id": "milkshake-005",
+    "category": "milkshake",
+    "source": "/products/MilkShake/Screenshot%202026-11-30%20145435.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\MilkShake\\Screenshot 2026-11-30 145435.png",
+    "thumbnail": "/products/thumbs/milkshake/milkshake-05.jpg"
+  },
+  {
+    "id": "milkshake-006",
+    "category": "milkshake",
+    "source": "/products/MilkShake/Screenshot%202026-11-30%20145512.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\MilkShake\\Screenshot 2026-11-30 145512.png",
+    "thumbnail": "/products/thumbs/milkshake/milkshake-06.jpg"
+  },
+  {
+    "id": "milkshake-007",
+    "category": "milkshake",
+    "source": "/products/MilkShake/Screenshot%202026-11-30%20145536.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\MilkShake\\Screenshot 2026-11-30 145536.png",
+    "thumbnail": "/products/thumbs/milkshake/milkshake-07.jpg"
+  },
+  {
+    "id": "milkshake-008",
+    "category": "milkshake",
+    "source": "/products/MilkShake/Screenshot%202026-11-30%20145605.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\MilkShake\\Screenshot 2026-11-30 145605.png",
+    "thumbnail": "/products/thumbs/milkshake/milkshake-08.jpg"
+  },
+  {
+    "id": "milkshake-009",
+    "category": "milkshake",
+    "source": "/products/MilkShake/Screenshot%202026-11-30%20145635.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\MilkShake\\Screenshot 2026-11-30 145635.png",
+    "thumbnail": "/products/thumbs/milkshake/milkshake-09.jpg"
+  },
+  {
+    "id": "milkshake-010",
+    "category": "milkshake",
+    "source": "/products/MilkShake/Screenshot%202026-11-30%20145714.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\MilkShake\\Screenshot 2026-11-30 145714.png",
+    "thumbnail": "/products/thumbs/milkshake/milkshake-10.jpg"
+  },
+  {
+    "id": "milkshake-011",
+    "category": "milkshake",
+    "source": "/products/MilkShake/Screenshot%202026-11-30%20145808.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\MilkShake\\Screenshot 2026-11-30 145808.png",
+    "thumbnail": "/products/thumbs/milkshake/milkshake-11.jpg"
+  },
+  {
+    "id": "curd-001",
+    "category": "curd",
+    "source": "/products/Curd/Screenshot%202026-11-30%20150810.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Curd\\Screenshot 2026-11-30 150810.png",
+    "thumbnail": "/products/thumbs/curd/curd-01.jpg"
+  },
+  {
+    "id": "curd-002",
+    "category": "curd",
+    "source": "/products/Curd/Screenshot%202026-11-30%20150823.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Curd\\Screenshot 2026-11-30 150823.png",
+    "thumbnail": "/products/thumbs/curd/curd-02.jpg"
+  },
+  {
+    "id": "curd-003",
+    "category": "curd",
+    "source": "/products/Curd/Screenshot%202026-11-30%20150840.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Curd\\Screenshot 2026-11-30 150840.png",
+    "thumbnail": "/products/thumbs/curd/curd-03.jpg"
+  },
+  {
+    "id": "curd-004",
+    "category": "curd",
+    "source": "/products/Curd/Screenshot%202026-11-30%20150943.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Curd\\Screenshot 2026-11-30 150943.png",
+    "thumbnail": "/products/thumbs/curd/curd-04.jpg"
+  },
+  {
+    "id": "curd-005",
+    "category": "curd",
+    "source": "/products/Curd/Screenshot%202026-11-30%20151002.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Curd\\Screenshot 2026-11-30 151002.png",
+    "thumbnail": "/products/thumbs/curd/curd-05.jpg"
+  },
+  {
+    "id": "curd-006",
+    "category": "curd",
+    "source": "/products/Curd/Screenshot%202026-11-30%20151120.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Curd\\Screenshot 2026-11-30 151120.png",
+    "thumbnail": "/products/thumbs/curd/curd-06.jpg"
+  },
+  {
+    "id": "curd-007",
+    "category": "curd",
+    "source": "/products/Curd/Screenshot%202026-11-30%20151136.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Curd\\Screenshot 2026-11-30 151136.png",
+    "thumbnail": "/products/thumbs/curd/curd-07.jpg"
+  },
+  {
+    "id": "curd-008",
+    "category": "curd",
+    "source": "/products/Curd/Screenshot%202026-11-30%20151211.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Curd\\Screenshot 2026-11-30 151211.png",
+    "thumbnail": "/products/thumbs/curd/curd-08.jpg"
+  },
+  {
+    "id": "curd-009",
+    "category": "curd",
+    "source": "/products/Curd/Screenshot%202026-11-30%20151233.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Curd\\Screenshot 2026-11-30 151233.png",
+    "thumbnail": "/products/thumbs/curd/curd-09.jpg"
+  },
+  {
+    "id": "curd-010",
+    "category": "curd",
+    "source": "/products/Curd/Screenshot%202026-11-30%20151302.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Curd\\Screenshot 2026-11-30 151302.png",
+    "thumbnail": "/products/thumbs/curd/curd-10.jpg"
+  },
+  {
+    "id": "curd-011",
+    "category": "curd",
+    "source": "/products/Curd/Screenshot%202026-11-30%20151318.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Curd\\Screenshot 2026-11-30 151318.png",
+    "thumbnail": "/products/thumbs/curd/curd-11.jpg"
+  },
+  {
+    "id": "butter-001",
+    "category": "butter",
+    "source": "/products/Butter/Screenshot%202026-11-30%20145946.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Butter\\Screenshot 2026-11-30 145946.png",
+    "thumbnail": "/products/thumbs/butter/butter-01.jpg"
+  },
+  {
+    "id": "butter-002",
+    "category": "butter",
+    "source": "/products/Butter/Screenshot%202026-11-30%20150025.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Butter\\Screenshot 2026-11-30 150025.png",
+    "thumbnail": "/products/thumbs/butter/butter-02.jpg"
+  },
+  {
+    "id": "butter-003",
+    "category": "butter",
+    "source": "/products/Butter/Screenshot%202026-11-30%20150211.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Butter\\Screenshot 2026-11-30 150211.png",
+    "thumbnail": "/products/thumbs/butter/butter-03.jpg"
+  },
+  {
+    "id": "butter-004",
+    "category": "butter",
+    "source": "/products/Butter/Screenshot%202026-11-30%20150239.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Butter\\Screenshot 2026-11-30 150239.png",
+    "thumbnail": "/products/thumbs/butter/butter-04.jpg"
+  },
+  {
+    "id": "butter-005",
+    "category": "butter",
+    "source": "/products/Butter/Screenshot%202026-11-30%20150312.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Butter\\Screenshot 2026-11-30 150312.png",
+    "thumbnail": "/products/thumbs/butter/butter-05.jpg"
+  },
+  {
+    "id": "butter-006",
+    "category": "butter",
+    "source": "/products/Butter/Screenshot%202026-11-30%20150342.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Butter\\Screenshot 2026-11-30 150342.png",
+    "thumbnail": "/products/thumbs/butter/butter-06.jpg"
+  },
+  {
+    "id": "butter-007",
+    "category": "butter",
+    "source": "/products/Butter/Screenshot%202026-11-30%20150401.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Butter\\Screenshot 2026-11-30 150401.png",
+    "thumbnail": "/products/thumbs/butter/butter-07.jpg"
+  },
+  {
+    "id": "butter-008",
+    "category": "butter",
+    "source": "/products/Butter/Screenshot%202026-11-30%20150513.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Butter\\Screenshot 2026-11-30 150513.png",
+    "thumbnail": "/products/thumbs/butter/butter-08.jpg"
+  },
+  {
+    "id": "compost-001",
+    "category": "compost",
+    "source": "/products/CowDung/Gemini_Generated_Image_l3p54rl3p54rl3p5%20(1).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\CowDung\\Gemini_Generated_Image_l3p54rl3p54rl3p5 (1).png",
+    "thumbnail": "/products/thumbs/compost/compost-01.jpg"
+  },
+  {
+    "id": "compost-002",
+    "category": "compost",
+    "source": "/products/CowDung/Gemini_Generated_Image_l3p54rl3p54rl3p5%20(2).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\CowDung\\Gemini_Generated_Image_l3p54rl3p54rl3p5 (2).png",
+    "thumbnail": "/products/thumbs/compost/compost-02.jpg"
+  },
+  {
+    "id": "compost-003",
+    "category": "compost",
+    "source": "/products/CowDung/Gemini_Generated_Image_l3p54rl3p54rl3p5%20(3).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\CowDung\\Gemini_Generated_Image_l3p54rl3p54rl3p5 (3).png",
+    "thumbnail": "/products/thumbs/compost/compost-03.jpg"
+  },
+  {
+    "id": "compost-004",
+    "category": "compost",
+    "source": "/products/CowDung/Gemini_Generated_Image_l3p54rl3p54rl3p5%20(4).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\CowDung\\Gemini_Generated_Image_l3p54rl3p54rl3p5 (4).png",
+    "thumbnail": "/products/thumbs/compost/compost-04.jpg"
+  },
+  {
+    "id": "compost-005",
+    "category": "compost",
+    "source": "/products/CowDung/Gemini_Generated_Image_l3p54rl3p54rl3p5%20(5).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\CowDung\\Gemini_Generated_Image_l3p54rl3p54rl3p5 (5).png",
+    "thumbnail": "/products/thumbs/compost/compost-05.jpg"
+  },
+  {
+    "id": "compost-006",
+    "category": "compost",
+    "source": "/products/CowDung/Gemini_Generated_Image_l3p54rl3p54rl3p5%20(6).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\CowDung\\Gemini_Generated_Image_l3p54rl3p54rl3p5 (6).png",
+    "thumbnail": "/products/thumbs/compost/compost-06.jpg"
+  },
+  {
+    "id": "compost-007",
+    "category": "compost",
+    "source": "/products/CowDung/Gemini_Generated_Image_l3p54rl3p54rl3p5%20(7).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\CowDung\\Gemini_Generated_Image_l3p54rl3p54rl3p5 (7).png",
+    "thumbnail": "/products/thumbs/compost/compost-07.jpg"
+  },
+  {
+    "id": "compost-008",
+    "category": "compost",
+    "source": "/products/CowDung/Gemini_Generated_Image_l3p54rl3p54rl3p5%20(8).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\CowDung\\Gemini_Generated_Image_l3p54rl3p54rl3p5 (8).png",
+    "thumbnail": "/products/thumbs/compost/compost-08.jpg"
+  },
+  {
+    "id": "compost-009",
+    "category": "compost",
+    "source": "/products/CowDung/Gemini_Generated_Image_l3p54rl3p54rl3p5%20(9).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\CowDung\\Gemini_Generated_Image_l3p54rl3p54rl3p5 (9).png",
+    "thumbnail": "/products/thumbs/compost/compost-09.jpg"
+  },
+  {
+    "id": "compost-010",
+    "category": "compost",
+    "source": "/products/CowDung/Gemini_Generated_Image_l3p54rl3p54rl3p5.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\CowDung\\Gemini_Generated_Image_l3p54rl3p54rl3p5.png",
+    "thumbnail": "/products/thumbs/compost/compost-10.jpg"
+  },
+  {
+    "id": "dhoop-001",
+    "category": "dhoop",
+    "source": "/products/DhoopSticks/Screenshot%202026-11-30%20151528.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\DhoopSticks\\Screenshot 2026-11-30 151528.png",
+    "thumbnail": "/products/thumbs/dhoop/dhoop-01.jpg"
+  },
+  {
+    "id": "dhoop-002",
+    "category": "dhoop",
+    "source": "/products/DhoopSticks/Screenshot%202026-11-30%20151548.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\DhoopSticks\\Screenshot 2026-11-30 151548.png",
+    "thumbnail": "/products/thumbs/dhoop/dhoop-02.jpg"
+  },
+  {
+    "id": "dhoop-003",
+    "category": "dhoop",
+    "source": "/products/DhoopSticks/Screenshot%202026-11-30%20151607.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\DhoopSticks\\Screenshot 2026-11-30 151607.png",
+    "thumbnail": "/products/thumbs/dhoop/dhoop-03.jpg"
+  },
+  {
+    "id": "dhoop-004",
+    "category": "dhoop",
+    "source": "/products/DhoopSticks/Screenshot%202026-11-30%20151639.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\DhoopSticks\\Screenshot 2026-11-30 151639.png",
+    "thumbnail": "/products/thumbs/dhoop/dhoop-04.jpg"
+  },
+  {
+    "id": "dhoop-005",
+    "category": "dhoop",
+    "source": "/products/DhoopSticks/Screenshot%202026-11-30%20151700.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\DhoopSticks\\Screenshot 2026-11-30 151700.png",
+    "thumbnail": "/products/thumbs/dhoop/dhoop-05.jpg"
+  },
+  {
+    "id": "dhoop-006",
+    "category": "dhoop",
+    "source": "/products/DhoopSticks/Screenshot%202026-11-30%20151730.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\DhoopSticks\\Screenshot 2026-11-30 151730.png",
+    "thumbnail": "/products/thumbs/dhoop/dhoop-06.jpg"
+  },
+  {
+    "id": "dhoop-007",
+    "category": "dhoop",
+    "source": "/products/DhoopSticks/Screenshot%202026-11-30%20151815.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\DhoopSticks\\Screenshot 2026-11-30 151815.png",
+    "thumbnail": "/products/thumbs/dhoop/dhoop-07.jpg"
+  },
+  {
+    "id": "dhoop-008",
+    "category": "dhoop",
+    "source": "/products/DhoopSticks/Screenshot%202026-11-30%20151915.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\DhoopSticks\\Screenshot 2026-11-30 151915.png",
+    "thumbnail": "/products/thumbs/dhoop/dhoop-08.jpg"
+  },
+  {
+    "id": "dhoop-009",
+    "category": "dhoop",
+    "source": "/products/DhoopSticks/Screenshot%202026-11-30%20151931.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\DhoopSticks\\Screenshot 2026-11-30 151931.png",
+    "thumbnail": "/products/thumbs/dhoop/dhoop-09.jpg"
+  },
+  {
+    "id": "plant-tonic-001",
+    "category": "plant-tonic",
+    "source": "/products/vedaglow.jpg",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\vedaglow.jpg",
+    "thumbnail": "/products/thumbs/plant-tonic/plant-tonic-01.jpg"
+  },
+  {
+    "id": "cattle-feed-001",
+    "category": "cattle-feed",
+    "source": "/products/Feed/Screenshot%202026-11-30%20152128.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Feed\\Screenshot 2026-11-30 152128.png",
+    "thumbnail": "/products/thumbs/cattle-feed/cattle-feed-01.jpg"
+  },
+  {
+    "id": "cattle-feed-002",
+    "category": "cattle-feed",
+    "source": "/products/Feed/Screenshot%202026-11-30%20152326.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Feed\\Screenshot 2026-11-30 152326.png",
+    "thumbnail": "/products/thumbs/cattle-feed/cattle-feed-02.jpg"
+  },
+  {
+    "id": "cattle-feed-003",
+    "category": "cattle-feed",
+    "source": "/products/Feed/Screenshot%202026-11-30%20152346.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Feed\\Screenshot 2026-11-30 152346.png",
+    "thumbnail": "/products/thumbs/cattle-feed/cattle-feed-03.jpg"
+  },
+  {
+    "id": "cattle-feed-004",
+    "category": "cattle-feed",
+    "source": "/products/Feed/Screenshot%202026-11-30%20152408.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Feed\\Screenshot 2026-11-30 152408.png",
+    "thumbnail": "/products/thumbs/cattle-feed/cattle-feed-04.jpg"
+  },
+  {
+    "id": "cattle-feed-005",
+    "category": "cattle-feed",
+    "source": "/products/Feed/Screenshot%202026-11-30%20152528.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Feed\\Screenshot 2026-11-30 152528.png",
+    "thumbnail": "/products/thumbs/cattle-feed/cattle-feed-05.jpg"
+  },
+  {
+    "id": "cattle-feed-006",
+    "category": "cattle-feed",
+    "source": "/products/Feed/Screenshot%202026-11-30%20152547.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Feed\\Screenshot 2026-11-30 152547.png",
+    "thumbnail": "/products/thumbs/cattle-feed/cattle-feed-06.jpg"
+  },
+  {
+    "id": "cattle-feed-007",
+    "category": "cattle-feed",
+    "source": "/products/Feed/Screenshot%202026-11-30%20152731.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Feed\\Screenshot 2026-11-30 152731.png",
+    "thumbnail": "/products/thumbs/cattle-feed/cattle-feed-07.jpg"
+  },
+  {
+    "id": "oil-001",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7%20(1).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7 (1).png",
+    "thumbnail": "/products/thumbs/oil/oil-01.jpg"
+  },
+  {
+    "id": "oil-002",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7%20(2).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7 (2).png",
+    "thumbnail": "/products/thumbs/oil/oil-02.jpg"
+  },
+  {
+    "id": "oil-003",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7%20(3).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7 (3).png",
+    "thumbnail": "/products/thumbs/oil/oil-03.jpg"
+  },
+  {
+    "id": "oil-004",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7%20(4).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7 (4).png",
+    "thumbnail": "/products/thumbs/oil/oil-04.jpg"
+  },
+  {
+    "id": "oil-005",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7%20(5).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7 (5).png",
+    "thumbnail": "/products/thumbs/oil/oil-05.jpg"
+  },
+  {
+    "id": "oil-006",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7%20(6).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7 (6).png",
+    "thumbnail": "/products/thumbs/oil/oil-06.jpg"
+  },
+  {
+    "id": "oil-007",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7%20(7).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7 (7).png",
+    "thumbnail": "/products/thumbs/oil/oil-07.jpg"
+  },
+  {
+    "id": "oil-008",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7%20(8).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7 (8).png",
+    "thumbnail": "/products/thumbs/oil/oil-08.jpg"
+  },
+  {
+    "id": "oil-009",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7%20(9).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7 (9).png",
+    "thumbnail": "/products/thumbs/oil/oil-09.jpg"
+  },
+  {
+    "id": "oil-010",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7%20(10).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7 (10).png",
+    "thumbnail": "/products/thumbs/oil/oil-10.jpg"
+  },
+  {
+    "id": "oil-011",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7%20(11).png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7 (11).png",
+    "thumbnail": "/products/thumbs/oil/oil-11.jpg"
+  },
+  {
+    "id": "oil-012",
+    "category": "oil",
+    "source": "/products/Oil/Gemini_Generated_Image_exm747exm747exm7.png",
+    "sourceFile": "D:\\Projects\\CowProducts\\public\\products\\Oil\\Gemini_Generated_Image_exm747exm747exm7.png",
+    "thumbnail": "/products/thumbs/oil/oil-12.jpg"
+  }
+]

@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import './ProductShowcase.css'
 
 const revealFromLeft = {
@@ -31,6 +32,7 @@ function ProductShowcase({
   tone = 'cream',
   reverse = false,
   ctaLabel = 'Explore Product',
+  ctaTo,
   onExplore,
 }) {
   const sectionClassName = [
@@ -68,10 +70,17 @@ function ProductShowcase({
           <p className="product-showcase__type">{productType}</p>
           <p className="product-showcase__tagline">{tagline}</p>
           <p className="product-showcase__description">{description}</p>
-          <button className="product-showcase__cta" type="button" onClick={onExplore}>
-            <span>{ctaLabel}</span>
-            <ArrowRight size={18} strokeWidth={1.9} aria-hidden="true" />
-          </button>
+          {ctaTo ? (
+            <Link className="product-showcase__cta" to={ctaTo}>
+              <span>{ctaLabel}</span>
+              <ArrowRight size={18} strokeWidth={1.9} aria-hidden="true" />
+            </Link>
+          ) : (
+            <button className="product-showcase__cta" type="button" onClick={onExplore}>
+              <span>{ctaLabel}</span>
+              <ArrowRight size={18} strokeWidth={1.9} aria-hidden="true" />
+            </button>
+          )}
         </motion.div>
       </div>
     </section>

@@ -123,6 +123,32 @@
   border-color: rgba(255, 255, 255, 0.18);
 }
 
+.navbar-cart-btn {
+  position: relative;
+  padding: 0;
+  cursor: pointer;
+}
+
+.navbar-cart-count {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 0.2rem;
+  border: 2px solid rgba(20, 34, 27, 0.92);
+  border-radius: 999px;
+  background: #a7c99a;
+  color: #14372a;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.62rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
 .navbar-menu-btn {
   display: none;
   width: 38px;

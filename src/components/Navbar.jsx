@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { NavLink, Link } from 'react-router-dom'
 import { ShoppingCart, User, Menu, X } from 'lucide-react'
+import { useCart } from '../context/CartContext'
 import './Navbar.css'
 
 const navItems = [
@@ -13,6 +14,7 @@ const navItems = [
 function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
+  const { itemCount, openCart } = useCart()
 
   useEffect(() => {
     const handleScroll = () => {
@@ -48,9 +50,19 @@ function Navbar() {
           </nav>
 
           <div className="navbar-actions">
-            <Link to="/cart" className="navbar-icon-btn" aria-label="Open cart">
+            <button
+              type="button"
+              className="navbar-icon-btn navbar-cart-btn"
+              onClick={openCart}
+              aria-label={`Open cart${itemCount > 0 ? `, ${itemCount} items` : ''}`}
+            >
               <ShoppingCart size={20} strokeWidth={1.8} />
-            </Link>
+              {itemCount > 0 && (
+                <span className="navbar-cart-count" aria-hidden="true">
+                  {itemCount > 99 ? '99+' : itemCount}
+                </span>
+              )}
+            </button>
             <Link to="/profile" className="navbar-icon-btn" aria-label="Open profile">
               <User size={20} strokeWidth={1.8} />
             </Link>

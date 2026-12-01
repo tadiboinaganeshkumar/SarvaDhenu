@@ -1,6 +1,7 @@
 import { Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
+import CartDrawer from './components/order/CartDrawer'
 import Home from './pages/Home'
 import Products from './pages/Products'
 import AboutUs from './pages/AboutUs'
@@ -19,6 +20,7 @@ function App() {
         <Route path="/profile" element={<div className="container section-padding" style={{paddingTop: '120px'}}><h1>Profile</h1><p>Profile page placeholder.</p></div>} />
       </Routes>
       <Footer />
+      <CartDrawer />
     </>
   )
 }
