@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { NavLink, Link } from 'react-router-dom'
 import { ShoppingCart, User, Menu, X } from 'lucide-react'
 import { useCart } from '../context/CartContext'
+import { assetUrl } from '../utils/assetUrl'
 import './Navbar.css'
 
 const navItems = [
@@ -33,7 +34,7 @@ function Navbar() {
       <div className="navbar-container">
         <div className="navbar-inner">
           <Link to="/" className="navbar-brand" aria-label="SarvaDhenu Home">
-            <img src="/brand-logo-circle.png" alt="" className="brand-logo" />
+            <img src={assetUrl('/brand-logo-circle.png')} alt="" className="brand-logo" />
             <span className="brand-mark">SarvaDhenu</span>
           </Link>
 

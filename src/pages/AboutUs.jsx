@@ -15,6 +15,7 @@ import {
   Wheat,
 } from 'lucide-react'
 import { brands, categories, categoryMap, products } from '../data/products'
+import { assetUrl } from '../utils/assetUrl'
 import './AboutUs.css'
 
 const BRAND_ORDER = [
@@ -248,7 +249,7 @@ function AboutUs() {
 
           <motion.div className="about-hero__visual" {...reveal(0.12)}>
             <figure className="about-hero__photo">
-              <img src="/about/cow-pasture.jpg" alt="Cow standing in a green pasture" />
+              <img src={assetUrl('/about/cow-pasture.jpg')} alt="Cow standing in a green pasture" />
               <figcaption>The whole-cow edit · from dairy to everyday care</figcaption>
             </figure>
           </motion.div>
@@ -302,7 +303,7 @@ function AboutUs() {
                       {pillar.number}
                     </span>
                     <div className="about-pillar__frame">
-                      <img src={pillar.image} alt={pillar.imageAlt} loading="lazy" />
+                      <img src={assetUrl(pillar.image)} alt={pillar.imageAlt} loading="lazy" />
                     </div>
                     <span className="about-pillar__icon" aria-hidden="true">
                       <Icon size={18} />

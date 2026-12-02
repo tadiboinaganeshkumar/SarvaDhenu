@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import { assetUrl } from '../utils/assetUrl'
 import './ProductShowcase.css'
 
 const revealFromLeft = {
@@ -54,7 +55,7 @@ function ProductShowcase({
           viewport={{ once: true, amount: 0.25 }}
         >
           <div className="product-showcase__image-frame">
-            <img className="product-showcase__image" src={image} alt={imageAlt} />
+            <img className="product-showcase__image" src={assetUrl(image)} alt={imageAlt} />
           </div>
         </motion.div>
 

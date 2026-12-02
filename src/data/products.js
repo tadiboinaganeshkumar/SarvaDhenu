@@ -9,7 +9,9 @@
  * Generated at: 2026-12-01T05:41:20.987Z
  */
 
-export const products = [
+import { assetUrl } from '../utils/assetUrl.js'
+
+const productData = [
   // Milk — 12 products
   {
     "id": "milk-001",
@@ -2132,6 +2134,13 @@ export const products = [
     "featuredRank": 99
   },
 ]
+
+// Respect Vite's base path (e.g. "/SarvaDhenu/") for public-folder images.
+export const products = productData.map((product) => ({
+  ...product,
+  image: assetUrl(product.image),
+  thumbnail: assetUrl(product.thumbnail),
+}))
 
 export const categories = [
   {

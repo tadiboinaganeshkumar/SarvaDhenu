@@ -411,9 +411,18 @@ const output = `/**
  * Generated at: ${generatedAt}
  */
 
-export const products = [
+import { assetUrl } from '../utils/assetUrl.js'
+
+const productData = [
 ${groups}
 ]
+
+// Respect Vite's base path (e.g. "/SarvaDhenu/") for public-folder images.
+export const products = productData.map((product) => ({
+  ...product,
+  image: assetUrl(product.image),
+  thumbnail: assetUrl(product.thumbnail),
+}))
 
 export const categories = ${JSON.stringify(categoryCounts, null, 2)}
 

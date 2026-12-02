@@ -1,3 +1,4 @@
+import { assetUrl } from '../utils/assetUrl'
 import './Footer.css'
 
 function Footer() {
@@ -6,7 +7,7 @@ function Footer() {
       <div className="container footer-inner">
         <div>
           <h3 className="footer-brand">
-            <img src="/brand-logo-circle.png" alt="" className="footer-logo" />
+            <img src={assetUrl('/brand-logo-circle.png')} alt="" className="footer-logo" />
             <span>SarvaDhenu</span>
           </h3>
           <p className="footer-text">

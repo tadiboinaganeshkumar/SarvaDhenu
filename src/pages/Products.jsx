@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react'
 import ProductShowcase from '../components/ProductShowcase'
+import { assetUrl } from '../utils/assetUrl'
 import './Products.css'
 
 const products = [
@@ -367,7 +368,7 @@ function Products() {
             >
               <div
                 className="showcase-media"
-                style={{ backgroundImage: `url(${activeProduct.image})` }}
+                style={{ backgroundImage: `url("${assetUrl(activeProduct.image)}")` }}
               />
             </motion.div>
 
